@@ -66,15 +66,6 @@ Outside of that I like building quality-of-life tooling for the home, and expand
   </tr>
 </table>
 
-## 📊 GitHub stats
-
-<div align="center">
-<a href="https://github.com/Charlie-C-1266/github-stats">
-  <img src="https://raw.githubusercontent.com/Charlie-C-1266/github-stats/master/generated/overview.svg" alt="GitHub overview stats" />
-  <img src="https://raw.githubusercontent.com/Charlie-C-1266/github-stats/master/generated/languages.svg" alt="Most used languages" />
-</a>
-</div>
-
 <details>
 <summary>🐍 Watch a snake eat my contribution graph</summary>
 <br />
